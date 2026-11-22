@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>The Invitation Studio</title>
+  <rect width="64" height="64" rx="14" fill="#1F3A33"/>
+  <path d="M16 50V32A16 16 0 0 1 48 32V50Z" fill="none" stroke="#C7A96B" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="32" cy="37" r="7" fill="#F7F1E8"/>
+</svg>
