@@ -31,12 +31,15 @@
 
 require('dotenv').config();
 const express = require('express');
+
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 const path = require('path');
 const { login, requireAdmin } = require('./auth');
  
 const app = express();
+app.set('trust proxy', 1);
+
 app.use(helmet({ contentSecurityPolicy: false })); // CSP off so iframes of other sites can load
 app.use(express.json({ limit: '100kb' }));
  
@@ -49,4 +52,7 @@ app.use('/api/admin', requireAdmin, require('./admin'));
 app.use(express.static(path.join(__dirname, '../client/dist')));
 app.use((req, res) => res.sendFile(path.join(__dirname, '../client/dist/index.html')));
  
-app.listen(process.env.PORT || 3001);
+module.exports = app;
+if (require.main === module) {
+  app.listen(process.env.PORT || 3001, () => console.log('API on 3001'));
+}
