@@ -120,7 +120,7 @@ blockquote p { margin: 0 0 4px; }
   align-items: center;
   gap: 13px;
   color: var(--gallery-gold);
-  font-size: 10px;
+  font-size: 30px;
   font-weight: 600;
   letter-spacing: 3px;
 }
@@ -633,7 +633,7 @@ blockquote p { margin: 0 0 4px; }
 
   .gallery-eyebrow {
     gap: 9px;
-    font-size: 8px;
+    font-size: 15px;
     letter-spacing: 2px;
   }
 
