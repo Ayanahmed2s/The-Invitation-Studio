@@ -68,11 +68,11 @@ console.log('items:', items);
           </p>
 
           <div className="gallery-intro-meta">
-            <span>WEBSITES</span>
+            <span>INVITATION WEBSITES</span>
             <i />
-            <span>PDF INVITATIONS</span>
+            <span>INVITATION PDF</span>
             <i />
-            <span>WEDDING FILMS</span>
+            <span>INVITATION VIDEOS</span>
           </div>
         </section>
 
